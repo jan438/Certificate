@@ -27,9 +27,9 @@ def drawRectHor(c, x, y, w, h, d, col1, col2):
     p.rect(x, y, w, h)
     c.clipPath(p, stroke = 1)
     if d == "b":
-        c.linearGradient(x, y, x, y + h, (col1, col2), (0, 1), extend = False)
+        c.linearGradient(x, y, x + w, y, (col1, col2), (0, 1), extend = False)
     if d == "t":
-        c.linearGradient(x, y, x, y + h, (col1, col2), (1, 0), extend = False)
+        c.linearGradient(x, y, x + w, y, (col1, col2), (1, 0), extend = False)
     c.restoreState()
 
 if sys.platform[0] == 'l':
