@@ -32,7 +32,9 @@ drawRect(c, 100, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 150, 100, 50, 200, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 200, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 
-drawRect(c, 300, 100, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#4b6777"))
+drawRect(c, 300, 500, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#4b6777"))
+drawRect(c, 300, 300, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#ce9e62"))
+drawRect(c, 300, 100, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#c1432e"))
 
 c.save()  
 
