@@ -4,7 +4,12 @@ from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.colors import Color, red, blue, yellow, green, white, darkblue, gold,  HexColor
 from reportlab.lib.units import mm, cm
-    
+
+dustyred = "#c1432e"
+rustedgold = "#ce9e62"
+silverhead = '#4b6777'    
+outsidearea = "#2c2c2c"
+
 def drawRect(c, x, y, w, h, d, col1, col2):    
     c.saveState()
     p = c.beginPath()
@@ -27,7 +32,7 @@ drawRect(c, 100, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 150, 100, 50, 200, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 200, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 
-drawRect(c, 300, 100, 200, 100, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
+drawRect(c, 300, 100, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#4b6777"))
 
 c.save()  
 
