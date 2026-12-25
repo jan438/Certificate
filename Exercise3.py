@@ -26,10 +26,10 @@ def drawRectHor(c, x, y, w, h, d, col1, col2):
     p = c.beginPath()
     p.rect(x, y, w, h)
     c.clipPath(p, stroke = 1)
-    if d == "b":
-        c.linearGradient(x, y, x + w, y, (col1, col2), (0, 1), extend = False)
-    if d == "t":
-        c.linearGradient(x, y, x + w, y, (col1, col2), (1, 0), extend = False)
+    if d == "r":
+        c.linearGradient(x, y, x + w, y, (col1, col2), (0.9, 1), extend = False)
+    if d == "l":
+        c.linearGradient(x, y, x + w, y, (col1, col2), (1, 0.9), extend = False)
     c.restoreState()
 
 if sys.platform[0] == 'l':
@@ -43,9 +43,9 @@ drawRect(c, 100, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 150, 100, 50, 200, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 drawRect(c, 200, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 
-drawRectHor(c, 300, 500, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#4b6777"))
-drawRectHor(c, 300, 300, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#ce9e62"))
-drawRectHor(c, 300, 100, 200, 100, "b", HexColor("#2c2c2c"), HexColor("#c1432e"))
+drawRectHor(c, 300, 500, 200, 100, "r", HexColor("#2c2c2c"), HexColor("#4b6777"))
+drawRectHor(c, 300, 300, 200, 100, "r", HexColor("#2c2c2c"), HexColor("#ce9e62"))
+drawRectHor(c, 300, 100, 200, 100, "r", HexColor("#2c2c2c"), HexColor("#c1432e"))
 
 c.save()  
 
