@@ -5,7 +5,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.colors import Color, red, blue, yellow, green, white, darkblue, gold,  HexColor
 from reportlab.lib.units import mm, cm
     
-def drawRect(c, x, y, w, h, d):    
+def drawRect(c, x, y, w, h, d, col1, col2):    
     c.saveState()
     p = c.beginPath()
     p.rect(x, y, w, h)
@@ -16,21 +16,18 @@ def drawRect(c, x, y, w, h, d):
         c.linearGradient(x, y, x, y + h, (col1, col2), (1, 0), extend = False)
     c.restoreState()
 
-col1 = HexColor("#b8bfbc")
-col2 = HexColor("#a4aaa8")
-
 if sys.platform[0] == 'l':
     path = '/home/jan/git/Certificate'
 if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/Certificate"
 os.chdir(path)
 c = Canvas("PDF/Exercise3.pdf", pagesize=letter)
-drawRect(c, 50, 100, 50, 200, "b")
-drawRect(c, 100, 100, 50, 200, "t")
-drawRect(c, 150, 100, 50, 200, "b")
-drawRect(c, 200, 100, 50, 200, "t")
+drawRect(c, 50, 100, 50, 200, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
+drawRect(c, 100, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
+drawRect(c, 150, 100, 50, 200, "b", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
+drawRect(c, 200, 100, 50, 200, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 
-drawRect(c, 300, 100, 200, 100, "t")
+drawRect(c, 300, 100, 200, 100, "t", HexColor("#b8bfbc"), HexColor("#a4aaa8"))
 
 c.save()  
 
