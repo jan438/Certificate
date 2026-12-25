@@ -25,10 +25,13 @@ if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/Certificate"
 os.chdir(path)
 c = Canvas("PDF/Exercise3.pdf", pagesize=letter)
-drawRect(c, 100, 100, 50, 200, "b")
-drawRect(c, 150, 100, 50, 200, "t")
-drawRect(c, 200, 100, 50, 200, "b")
-drawRect(c, 250, 100, 50, 200, "t")
+drawRect(c, 50, 100, 50, 200, "b")
+drawRect(c, 100, 100, 50, 200, "t")
+drawRect(c, 150, 100, 50, 200, "b")
+drawRect(c, 200, 100, 50, 200, "t")
+
+drawRect(c, 300, 100, 200, 100, "t")
+
 c.save()  
 
 key = input("Wait")
